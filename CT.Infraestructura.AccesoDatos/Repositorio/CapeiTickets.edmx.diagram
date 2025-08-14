@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="665ce282c9074a0bbfd4a7f3e66e6452" Name="Diagram1">
+        <EntityTypeShape EntityType="CapeiTicketsModel.CATEGORIA" Width="1.5" PointX="3" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="CapeiTicketsModel.PRIORIDAD" Width="1.5" PointX="3" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="CapeiTicketsModel.ROL" Width="1.5" PointX="0.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="CapeiTicketsModel.SOLUCION_TICKET" Width="1.5" PointX="7.5" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="CapeiTicketsModel.TICKET" Width="1.5" PointX="5.25" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="CapeiTicketsModel.USUARIO" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="CapeiTicketsModel.FK__TICKET__Categori__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="CapeiTicketsModel.FK__TICKET__Priorida__4AB81AF0" ManuallyRouted="false" />
+        <AssociationConnector Association="CapeiTicketsModel.FK__USUARIO__RolID__3E52440B" ManuallyRouted="false" />
+        <AssociationConnector Association="CapeiTicketsModel.FK__SOLUCION___Ticke__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="CapeiTicketsModel.FK__TICKET__UsuarioI__49C3F6B7" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

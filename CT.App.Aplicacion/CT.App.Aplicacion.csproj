@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{441C9A01-4071-4DF9-9D1B-2EA64C0FEC29}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CT.App.Aplicacion</RootNamespace>
+    <AssemblyName>CT.App.Aplicacion</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClaseServicio\CategoriaServicio.cs" />
+    <Compile Include="ClaseServicio\PrioridadServicio.cs" />
+    <Compile Include="ClaseServicio\RolServicio.cs" />
+    <Compile Include="ClaseServicio\Solucion_TicketServicio.cs" />
+    <Compile Include="ClaseServicio\SqlAuthService.cs" />
+    <Compile Include="ClaseServicio\TicketServicio.cs" />
+    <Compile Include="ClaseServicio\UsuarioServicio.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\CT.App.AplicacionDTO\CT.App.AplicacionDTO.csproj">
+      <Project>{AC4FED18-CF23-4B2F-AE36-F307508A8BE8}</Project>
+      <Name>CT.App.AplicacionDTO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CT.Dominio.Modelo\CT.Dominio.Modelo.csproj">
+      <Project>{64ca441a-a6ab-4a88-b770-b072a6e5b46a}</Project>
+      <Name>CT.Dominio.Modelo</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CT.Dominio.Servicio\CT.Dominio.Servicio.csproj">
+      <Project>{4a3189fb-645a-4a9c-8933-ddf28bf2b567}</Project>
+      <Name>CT.Dominio.Servicio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CT.Infraestructura.AccesoDatos\CT.Infraestructura.AccesoDatos.csproj">
+      <Project>{61e8359b-f3f0-4a18-bf6b-7cecfa469f30}</Project>
+      <Name>CT.Infraestructura.AccesoDatos</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
